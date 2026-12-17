@@ -30,12 +30,13 @@ No frameworks, no build step — just open `index.html` in a browser.
 
 ## 📁 Project Structure
 
-HackHolics/
-├── index.html      # Page structure & content
-├── style.css       # Styling & responsive layout
-├── script.js       # Menu, scroll animations, counters, event filter
-├── images/         # Member photos
-└── LICENSE
+| File / Folder | Purpose |
+|---------------|---------|
+| `index.html` | Page structure & content |
+| `style.css` | Styling & responsive layout |
+| `script.js` | Menu, scroll animations, counters, event filter |
+| `images/` | Member photos |
+| `LICENSE` | MIT License |
 
 ## ✨ Features
 
