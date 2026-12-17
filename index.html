@@ -1,109 +1,203 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f3e9">
-  <meta name="description" content="HackHolics: Team website">
-  <meta property="og:title" content="HackHolics: Team website">
-  <meta property="og:description" content="HackHolics: Team website">
+  <meta name="description" content="HackHolics is a team of four participating in tech events and competitions. Meet the members and see our journey.">
+  <meta property="og:title" content="HackHolics — Team Website">
+  <meta property="og:description" content="A team of four: Anik Mitra, Atreyee Mondal, Ram Rounak Mukherjee and Agniv Roy.">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="HackHolics: Team website">
-  <meta name="twitter:description" content="HackHolics: Team website">
-  <title>HackHolics: Team website</title>
+  <title>HackHolics — Team Website</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="header" id="top">
     <a class="brand" href="#top" aria-label="HackHolics home">HACKHOLICS</a>
     <nav class="nav" id="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#team">Team</a><a href="#journey">Events</a>
+      <a href="#about">About</a>
+      <a href="#team">Team</a>
+      <a href="#journey">Events</a>
     </nav>
-    <button class="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <a class="github-btn" href="https://github.com/anikm112128-stack/HackHolics" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+    <button class="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
   </header>
 
-  <main>
+  <main id="main">
+    <!-- HERO -->
     <section class="hero">
-      <div class="hero-copy">
+      <div class="hero-copy reveal">
         <p class="eyebrow"><span></span> MEET THE TEAM</p>
         <h1>We are<br><em>HackHolics.</em></h1>
         <p class="intro">A team of four: Anik Mitra, Atreyee Mondal, Ram Rounak Mukherjee and Agniv Roy.</p>
-        <a class="primary-link" href="#team">MEET THE MEMBERS <span>↓</span></a>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#team">Meet the members</a>
+          <a class="btn btn-outline" href="#journey">Our journey</a>
+        </div>
       </div>
-      <aside class="hero-panel" aria-label="Team overview">
+
+      <aside class="hero-panel reveal" aria-label="Team overview">
         <div class="panel-top"><span>HACKHOLICS</span><span>TEAM / 2026</span></div>
         <div class="panel-number">04</div>
-        <p>People, ideas<br>and shared work.</p>
-        <div class="panel-bottom"><span>ANIK MITRA</span><span>ATREYEE MONDAL</span><span>RAM ROUNAK MUKHERJEE</span><span>AGNIV ROY</span></div>
+        <p class="panel-text">People, ideas<br>and shared work.</p>
+        <ul class="panel-list">
+          <li><span>01</span> ANIK MITRA</li>
+          <li><span>02</span> ATREYEE MONDAL</li>
+          <li><span>03</span> RAM ROUNAK MUKHERJEE</li>
+          <li><span>04</span> AGNIV ROY</li>
+        </ul>
       </aside>
-      <div class="hero-bottom"><span>INDEPENDENT TEAM</span><span>01 — 04 MEMBERS</span></div>
+
+      <div class="hero-bottom">
+        <span>INDEPENDENT TEAM</span>
+        <span>01 &mdash; 04 MEMBERS</span>
+      </div>
     </section>
 
-    <section class="about section" id="about">
-      <div class="section-kicker"><span>01</span> ABOUT HACKHOLICS</div>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-kicker reveal"><span>01</span> ABOUT HACKHOLICS</div>
       <div class="about-content">
-        <h2>A little about<br><em>our team.</em></h2>
-        <div class="about-text">
+        <h2 class="reveal">A little about<br><em>our team.</em></h2>
+        <div class="about-text reveal">
           <p>HackHolics is the team name behind our participation in tech events and competitions.</p>
           <p>This page brings together the members, events and achievement shared with us.</p>
         </div>
       </div>
-      <div class="fact-strip">
-        <div><strong>04</strong><span>TEAM MEMBERS</span></div>
-        <div><strong>02</strong><span>EVENTS SHARED</span></div>
-        <div><strong>TOP 10</strong><span>GENARRATIVE CLASH</span></div>
+      <div class="fact-strip reveal">
+        <div><strong data-count="4" data-pad="2">00</strong><span>TEAM MEMBERS</span></div>
+        <div><strong data-count="2" data-pad="2">00</strong><span>EVENTS SHARED</span></div>
+        <div><strong>TOP <span data-count="10">0</span></strong><span>GENARRATIVE CLASH</span></div>
       </div>
     </section>
 
-    <section class="team section" id="team">
-      <div class="section-kicker"><span>02</span> THE PEOPLE</div>
-      <div class="section-title"><h2>Meet the <em>members.</em></h2><p>The four members of HackHolics.</p></div>
+    <!-- TEAM -->
+    <section class="section" id="team">
+      <div class="section-kicker reveal"><span>02</span> THE PEOPLE</div>
+      <div class="section-title reveal">
+        <h2>Meet the <em>members.</em></h2>
+        <p>The four members of HackHolics.</p>
+      </div>
       <div class="team-grid">
-        <article class="member"><div class="member-index">01 / MEMBER</div><h3>Anik Mitra</h3><p>HACKHOLICS MEMBER</p></article>
-        <article class="member"><div class="member-index">02 / MEMBER</div><h3>Atreyee Mondal</h3><p>HACKHOLICS MEMBER</p></article>
-        <article class="member"><div class="member-index">03 / MEMBER</div><h3>Ram Rounak Mukherjee</h3><p>HACKHOLICS MEMBER</p></article>
-        <article class="member"><div class="member-index">04 / MEMBER</div><h3>Agniv Roy</h3><p>HACKHOLICS MEMBER</p></article>
+        <article class="member reveal" tabindex="0">
+          <div class="member-top"><span class="monogram">AM</span><span class="member-index">01 / MEMBER</span></div>
+          <h3>Anik Mitra</h3><p>HACKHOLICS MEMBER</p>
+        </article>
+        <article class="member reveal" tabindex="0">
+          <div class="member-top"><span class="monogram">AM</span><span class="member-index">02 / MEMBER</span></div>
+          <h3>Atreyee Mondal</h3><p>HACKHOLICS MEMBER</p>
+        </article>
+        <article class="member reveal" tabindex="0">
+          <div class="member-top"><span class="monogram">RM</span><span class="member-index">03 / MEMBER</span></div>
+          <h3>Ram Rounak Mukherjee</h3><p>HACKHOLICS MEMBER</p>
+        </article>
+        <article class="member reveal" tabindex="0">
+          <div class="member-top"><span class="monogram">AR</span><span class="member-index">04 / MEMBER</span></div>
+          <h3>Agniv Roy</h3><p>HACKHOLICS MEMBER</p>
+        </article>
       </div>
     </section>
 
-    <section class="journey section" id="journey">
-      <div class="section-kicker"><span>03</span> EVENTS &amp; ACHIEVEMENTS</div>
-      <div class="section-title"><h2>Our <em>journey.</em></h2><p>The events and result shared with us.</p></div>
-      <article class="achievement">
+    <!-- EVENTS -->
+    <section class="section" id="journey">
+      <div class="section-kicker reveal"><span>03</span> EVENTS &amp; ACHIEVEMENTS</div>
+      <div class="section-title reveal">
+        <h2>Our <em>journey.</em></h2>
+        <p>The events and result shared with us.</p>
+      </div>
+
+      <div class="filter reveal" role="group" aria-label="Filter events">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="achievement">Achievement</button>
+        <button class="filter-btn" type="button" data-filter="participation">Participation</button>
+      </div>
+
+      <article class="achievement reveal" data-type="achievement">
         <div class="achievement-label">ACHIEVEMENT</div>
         <div class="achievement-score"><span>TOP</span><strong>10</strong></div>
-        <div class="achievement-detail"><h3>GeNarrative Clash</h3><p>Hosted by Techno India University</p></div>
+        <div class="achievement-detail">
+          <h3>GeNarrative Clash</h3>
+          <p>Hosted by Techno India University</p>
+        </div>
       </article>
-      <div class="event-list">
-        <div class="event-list-head"><span>PARTICIPATION</span><span>EVENT / HOST</span></div>
-        <div class="event"><span class="event-no">01</span><div><h3>GeNarrative Clash</h3><p>Techno India University</p></div><span class="event-result">TOP 10</span></div>
-        <div class="event"><span class="event-no">02</span><div><h3>PromptWaves</h3><p>jsmyn.labs</p></div><span class="event-result">PARTICIPATED</span></div>
+
+      <div class="event-list reveal">
+        <div class="event-list-head"><span>PARTICIPATION</span><span>EVENT / HOST</span><span>RESULT</span></div>
+        <div class="event" data-type="achievement">
+          <span class="event-no">01</span>
+          <div><h3>GeNarrative Clash</h3><p>Techno India University</p></div>
+          <span class="event-result result-top">TOP 10</span>
+        </div>
+        <div class="event" data-type="participation">
+          <span class="event-no">02</span>
+          <div><h3>PromptWaves</h3><p>jsmyn.labs</p></div>
+          <span class="event-result">PARTICIPATED</span>
+        </div>
       </div>
     </section>
-
   </main>
 
-  <section class="license"><div><span class="license-kicker">PROJECT LICENSE</span><h2>MIT <em>License.</em></h2><p>HackHolics is released under the MIT License.</p></div><a href="LICENSE" target="_blank" rel="noopener noreferrer">READ THE LICENSE ↗</a></section>
+  <!-- LICENSE -->
+  <section class="license reveal">
+    <div>
+      <span class="license-kicker">PROJECT LICENSE</span>
+      <h2>MIT <em>License.</em></h2>
+      <p>HackHolics is released under the MIT License.</p>
+    </div>
+    <a class="btn btn-outline" href="LICENSE" target="_blank" rel="noopener noreferrer">Read the license &#8599;</a>
+  </section>
 
-  <footer class="footer"><a class="brand" href="#top">HACKHOLICS</a><span>© <span id="year"></span> HACKHOLICS</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <footer class="footer">
+    <div class="footer-main">
+      <div>
+        <a class="brand" href="#top">HACKHOLICS</a>
+        <p>A team of four participating in<br>tech events and competitions.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#team">Team</a>
+        <a href="#journey">Events</a>
+      </nav>
+      <div class="footer-links">
+        <a href="https://github.com/anikm112128-stack/HackHolics" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+        <a href="LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> HACKHOLICS</span>
+      <a href="#top">BACK TO TOP &#8593;</a>
+    </div>
+  </footer>
 
-  <script>
-    const menu = document.querySelector('.menu');
-    const nav = document.querySelector('.nav');
-    menu.addEventListener('click', () => {
-      const open = menu.getAttribute('aria-expanded') === 'true';
-      menu.setAttribute('aria-expanded', String(!open));
-      nav.classList.toggle('open', !open);
-    });
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      menu.setAttribute('aria-expanded', 'false');
-    }));
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-</body>
+  <script src="script.js"></script>
+<script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){if(navigator.userActivation&&navigator.userActivation.isActive)parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script></body>
 </html>
