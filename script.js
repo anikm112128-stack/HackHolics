@@ -2,10 +2,8 @@
 (function () {
   "use strict";
 
-  // Auto year
   document.getElementById("year").textContent = new Date().getFullYear();
 
-  // Mobile menu
   const menu = document.querySelector(".menu");
   const nav = document.getElementById("nav");
   menu.addEventListener("click", () => {
@@ -20,13 +18,11 @@
     })
   );
 
-  // Header border on scroll
   const header = document.querySelector(".header");
   addEventListener("scroll", () => {
     header.classList.toggle("scrolled", scrollY > 10);
   }, { passive: true });
 
-  // Scroll reveal
   const revealObserver = new IntersectionObserver(
     (entries) => entries.forEach((e) => {
       if (e.isIntersecting) {
@@ -38,7 +34,6 @@
   );
   document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
 
-  // Animated counters
   const countObserver = new IntersectionObserver(
     (entries) => entries.forEach((e) => {
       if (!e.isIntersecting) return;
@@ -57,7 +52,6 @@
   );
   document.querySelectorAll("[data-count]").forEach((el) => countObserver.observe(el));
 
-  // Active nav link
   const sections = ["about", "team", "journey"].map((id) => document.getElementById(id));
   const navLinks = nav.querySelectorAll("a");
   const sectionObserver = new IntersectionObserver(
@@ -72,7 +66,6 @@
   );
   sections.forEach((s) => s && sectionObserver.observe(s));
 
-  // Event filter: all / achievement / participation
   const filterBtns = document.querySelectorAll(".filter-btn");
   const filterable = document.querySelectorAll("[data-type]");
   filterBtns.forEach((btn) =>
@@ -81,7 +74,6 @@
       btn.classList.add("active");
       const f = btn.dataset.filter;
       filterable.forEach((el) => {
-        // "participation" shows the full list; "achievement" shows only Top 10 items
         const show = f === "all" || el.dataset.type === f ||
                      (f === "participation" && el.classList.contains("event"));
         el.classList.toggle("hidden", !show);
