@@ -2,7 +2,7 @@
 
 A team of four participating in tech events and competitions.
 
-🌐 **Live site:** https://anikm112128-stack.github.io/HackHolics/
+🌐 **Live site:** https://www.hackholics.space/
 
 ## 👥 The Team
 
